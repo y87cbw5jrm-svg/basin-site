@@ -1,7 +1,8 @@
 # Basin
 
 A market dynamics observatory for the S&P 1500 and the S&P International 700 (the
-S&P Global 1200 outside the US): attractors and flow, renormalization, rough path theory
+S&P Global 1200 outside the US): attractors and flow, effective theory (renormalization group, coarse graining,
+information bottleneck, categorical abstraction), rough path theory
 (paths on manifolds, flow matching, differential equations), information
 and transfer entropy, regimes, early warnings, CEO backgrounds, and a picks-and-shovels supplier screen
 with point-in-time backtests. An Evidence page says how each filter
